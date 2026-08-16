@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Elucid Solutions LLC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">Elucid Solutions</a>
+            <nav>
+                <a href="index.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="contact-layout">
+                <!-- Left Side: Simple Info -->
+                <div class="contact-info">
+                    <h1 style="font-size: 3.5rem; margin-bottom: 1.5rem; line-height: 1.1;">Contact Us.</h1>
+                    <p>Submit your project details or general inquiries using the form, and we will get back to you to discuss your CAD drafting needs.</p>
+                </div>
+                
+                <!-- Right Side: Form -->
+                <div>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="grid-2" style="gap: 2rem;">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message & Project Details</label>
+                            <textarea id="message" name="message" placeholder="Please provide details about your project needs..." required></textarea>
+                        </div>
+
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-legal">
+                Elucid Solutions LLC provides strictly specialized 2D CAD drafting, formatting, and digitization services based solely on client-provided field markups. We are not licensed architects or engineers in the State of California or any other jurisdiction. We do not provide architectural design, engineering analysis, structural calculations, or code-compliance certifications. All deliverables must be reviewed, verified, and stamped (if required) by the client’s designated licensed professionals prior to implementation or submission.
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Elucid Solutions LLC. All rights reserved.</span>
+                <a href="terms.html">Terms of Service & Legal</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
